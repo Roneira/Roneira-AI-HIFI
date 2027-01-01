@@ -1,6 +1,6 @@
 # Roneira AI HIFI
 
-[![CI](https://github.com/aaron-seq/Roneira-AI-HIFI/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/aaron-seq/Roneira-AI-HIFI/actions/workflows/ci.yml)
+[![CI](https://github.com/Roneira/Roneira-AI-HIFI/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/Roneira/Roneira-AI-HIFI/actions/workflows/ci.yml)
 
 Track your Indian and US stocks in one portfolio, and research price forecasts that show how they were made and where they fall short.
 
@@ -47,7 +47,7 @@ Next.js 16 and React 19 serve the web app and its API routes. A FastAPI service 
 Use Node **22.12 or newer**, npm 9 or newer and **Python 3.11**. Python 3.11 matches the tested ML runtime. Docker is needed for local Supabase; a deliberately configured hosted development project is an alternative (see [CONTRIBUTING.md](CONTRIBUTING.md#development-setup)).
 
 ```bash
-git clone https://github.com/aaron-seq/Roneira-AI-HIFI.git
+git clone https://github.com/Roneira/Roneira-AI-HIFI.git
 cd Roneira-AI-HIFI
 npm ci
 python3.11 -m venv .venv
@@ -132,7 +132,7 @@ SQL regression instructions are in [supabase/tests/README.md](supabase/tests/REA
 
 ## Contributing and known limits
 
-New here? Pick a [good first issue](https://github.com/aaron-seq/Roneira-AI-HIFI/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22) and read [CONTRIBUTING.md](CONTRIBUTING.md). Current work is in [Milestone M5](https://github.com/aaron-seq/Roneira-AI-HIFI/milestone/5) and the [project status](docs/product/PROJECT-STATUS.md). The [product plan](docs/product/README.md) and [decision records](docs/adr/README.md) explain what is planned and why.
+New here? Pick a [good first issue](https://github.com/Roneira/Roneira-AI-HIFI/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22) and read [CONTRIBUTING.md](CONTRIBUTING.md). Current work is in [Milestone M5](https://github.com/Roneira/Roneira-AI-HIFI/milestone/5) and the [project status](docs/product/PROJECT-STATUS.md). The [product plan](docs/product/README.md) and [decision records](docs/adr/README.md) explain what is planned and why.
 
 **Not implemented:** realized gains and other transaction accounting, forecast dates tied to exchange calendars, an account-deletion and retention policy, risk budgeting, calibrated probabilities, prediction intervals and automated portfolio management.
 

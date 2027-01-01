@@ -2,8 +2,8 @@
 
 Last verified: 2026-12-22, against `main` at `2f52943`.
 
-- Repository: [aaron-seq/Roneira-AI-HIFI](https://github.com/aaron-seq/Roneira-AI-HIFI)
-- Tracking: [Project #16](https://github.com/users/aaron-seq/projects/16) and [Milestone M5](https://github.com/aaron-seq/Roneira-AI-HIFI/milestone/5)
+- Repository: [Roneira/Roneira-AI-HIFI](https://github.com/Roneira/Roneira-AI-HIFI)
+- Tracking: [Project #16](https://github.com/users/aaron-seq/projects/16) and [Milestone M5](https://github.com/Roneira/Roneira-AI-HIFI/milestone/5)
 - Product requirements: [product plan](README.md)
 - Decisions: [ADRs](../adr/README.md) and the [decision log](#decisions) below
 - Security: [threat model](../security/THREAT-MODEL.md)
@@ -15,9 +15,9 @@ This file is where to resume work. When it disagrees with GitHub, the issue and 
 
 | When | Outcome | Tracking |
 |---|---|---|
-| Now | Finish M5: a patched, honest and bounded public prototype | [Milestone M5](https://github.com/aaron-seq/Roneira-AI-HIFI/milestone/5), the open pull requests and the owner actions below |
+| Now | Finish M5: a patched, honest and bounded public prototype | [Milestone M5](https://github.com/Roneira/Roneira-AI-HIFI/milestone/5), the open pull requests and the owner actions below |
 | Done (2026-12-22) | Fix profile loading, so a failed request cannot make an account look empty or overwrite its settings | GAP-18 below |
-| Later | Record trades, cash and dividends, then realized profit and loss and a named return | FEAT-001 below; [#182](https://github.com/aaron-seq/Roneira-AI-HIFI/issues/182) (archived) |
+| Later | Record trades, cash and dividends, then realized profit and loss and a named return | FEAT-001 below; [#182](https://github.com/Roneira/Roneira-AI-HIFI/issues/182) (archived) |
 | Later | Judge forecasts on outcomes that were still in the future when they were made | [ADR 0015](../adr/0015-prospective-forecast-evidence.md) |
 | Later | Compare horizons side by side and plan portfolio risk | [ADR 0011](../adr/0011-indian-equity-risk-planning.md) |
 | Not planned | Paid hosting | [Open-source and hosting PRD](open-source-hosting-prd.md) |
@@ -26,13 +26,13 @@ Later items have no date. Each waits for the evidence named in its record. Unsch
 
 ## Current state
 
-GitHub holds the live state: [open pull requests](https://github.com/aaron-seq/Roneira-AI-HIFI/pulls), [open issues](https://github.com/aaron-seq/Roneira-AI-HIFI/issues) and [Project #16](https://github.com/users/aaron-seq/projects/16). This page does not copy it.
+GitHub holds the live state: [open pull requests](https://github.com/Roneira/Roneira-AI-HIFI/pulls), [open issues](https://github.com/Roneira/Roneira-AI-HIFI/issues) and [Project #16](https://github.com/users/aaron-seq/projects/16). This page does not copy it.
 
 ### Owner actions
 
 1. Check `ML_BACKEND_URL` and `ML_SERVICE_TOKEN` for Production in Vercel, then redeploy. The live site has no prices or forecasts, because the web app reports that its market service is not configured.
 2. Apply migrations 016 and 017 to the hosted database if it does not have them; [DEPLOYMENT.md](../../DEPLOYMENT.md) lists the order. Until it has 017, price-alert changes are missing from the audit log.
-3. Change the repository settings in [#231](https://github.com/aaron-seq/Roneira-AI-HIFI/issues/231), and replace the About text, which still describes React, Express and Flask. Proposed: "Next.js stock research and portfolio tracker with a FastAPI ML service. Forecasts are heuristic, shown with their limits, and are not investment advice."
+3. Change the repository settings in [#231](https://github.com/Roneira/Roneira-AI-HIFI/issues/231), and replace the About text, which still describes React, Express and Flask. Proposed: "Next.js stock research and portfolio tracker with a FastAPI ML service. Forecasts are heuristic, shown with their limits, and are not investment advice."
 4. Decide whether usernames may be publicly listed (GAP-17 below). No app code needs that access any more.
 5. Accept or override the Later recommendation for FEAT-001 below.
 

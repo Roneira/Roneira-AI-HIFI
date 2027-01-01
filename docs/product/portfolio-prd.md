@@ -40,14 +40,14 @@ The current change targets P1–P3. Passing them does not satisfy P4–P5.
 
 ## Dependencies, risks and rollout
 
-Dependencies include quote quality/currency contracts, migration 013 and private Auth/RLS. Migration 015 repairs [#174](https://github.com/aaron-seq/Roneira-AI-HIFI/issues/174)'s audit/delete compatibility under [ADR 0002](../adr/0002-audit-retention-on-account-deletion.md). Erasure and retained-data policy remain unresolved in [#196](https://github.com/aaron-seq/Roneira-AI-HIFI/issues/196). Data revisions, edited holdings and current FX can change what users infer; surface those limits rather than smoothing the series.
+Dependencies include quote quality/currency contracts, migration 013 and private Auth/RLS. Migration 015 repairs [#174](https://github.com/Roneira/Roneira-AI-HIFI/issues/174)'s audit/delete compatibility under [ADR 0002](../adr/0002-audit-retention-on-account-deletion.md). Erasure and retained-data policy remain unresolved in [#196](https://github.com/Roneira/Roneira-AI-HIFI/issues/196). Data revisions, edited holdings and current FX can change what users infer; surface those limits rather than smoothing the series.
 
 Apply the additive migration to a verified development target, run disposable SQL/Auth checks, then release capture UI after review. To roll back, revert/disable UI and capture routing while retaining private saved rows; do not drop history or weaken RLS. Future accounting should launch with a reconciled test/import cohort and an exportable correction trail; stop new imports/calculation display if reconciliation fails.
 
 ## Backlog mapping
 
-- [#178](https://github.com/aaron-seq/Roneira-AI-HIFI/issues/178): current private capture/history slice.
-- [#147](https://github.com/aaron-seq/Roneira-AI-HIFI/issues/147): journal, realized P&L and attribution; requires validated ledger completeness first.
-- [#174](https://github.com/aaron-seq/Roneira-AI-HIFI/issues/174), [#176](https://github.com/aaron-seq/Roneira-AI-HIFI/issues/176): account lifecycle and recovery dependencies.
+- [#178](https://github.com/Roneira/Roneira-AI-HIFI/issues/178): current private capture/history slice.
+- [#147](https://github.com/Roneira/Roneira-AI-HIFI/issues/147): journal, realized P&L and attribution; requires validated ledger completeness first.
+- [#174](https://github.com/Roneira/Roneira-AI-HIFI/issues/174), [#176](https://github.com/Roneira/Roneira-AI-HIFI/issues/176): account lifecycle and recovery dependencies.
 - Proposed **#182**: append-only transaction/cash-flow records, idempotent import and holdings reconciliation; subordinate delivery to #147, not a parallel accounting implementation.
 - Proposed **#190**: source freshness, quote currency and coverage contracts; see the market-data PRD.

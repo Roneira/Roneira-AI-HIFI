@@ -1,8 +1,8 @@
 # ADR 0007: Expose actual algorithms, unavailable forecasts and honest scores
 
 - **Status:** Proposed — human review requested, 2026-10-21.
-- **Review record:** [#198](https://github.com/aaron-seq/Roneira-AI-HIFI/issues/198); no approval inferred from existing code or merges. #198 was archived on 2026-10-27 without a recorded decision.
-- **Related issues:** [#142](https://github.com/aaron-seq/Roneira-AI-HIFI/issues/142) · [#143](https://github.com/aaron-seq/Roneira-AI-HIFI/issues/143) · [#145](https://github.com/aaron-seq/Roneira-AI-HIFI/issues/145) · [#158](https://github.com/aaron-seq/Roneira-AI-HIFI/issues/158) · [#171](https://github.com/aaron-seq/Roneira-AI-HIFI/issues/171) · [#172](https://github.com/aaron-seq/Roneira-AI-HIFI/issues/172) · [#180](https://github.com/aaron-seq/Roneira-AI-HIFI/issues/180) · [#181](https://github.com/aaron-seq/Roneira-AI-HIFI/issues/181) · [#192](https://github.com/aaron-seq/Roneira-AI-HIFI/issues/192)
+- **Review record:** [#198](https://github.com/Roneira/Roneira-AI-HIFI/issues/198); no approval inferred from existing code or merges. #198 was archived on 2026-10-27 without a recorded decision.
+- **Related issues:** [#142](https://github.com/Roneira/Roneira-AI-HIFI/issues/142) · [#143](https://github.com/Roneira/Roneira-AI-HIFI/issues/143) · [#145](https://github.com/Roneira/Roneira-AI-HIFI/issues/145) · [#158](https://github.com/Roneira/Roneira-AI-HIFI/issues/158) · [#171](https://github.com/Roneira/Roneira-AI-HIFI/issues/171) · [#172](https://github.com/Roneira/Roneira-AI-HIFI/issues/172) · [#180](https://github.com/Roneira/Roneira-AI-HIFI/issues/180) · [#181](https://github.com/Roneira/Roneira-AI-HIFI/issues/181) · [#192](https://github.com/Roneira/Roneira-AI-HIFI/issues/192)
 
 ## Context
 
@@ -32,4 +32,4 @@ Choose a versioned compatibility/deprecation contract for score fields and inval
 
 - [ml/MODELS.md](../../ml/MODELS.md)
 - [ml/app/models/ensemble.py](../../ml/app/models/ensemble.py)
-- [Model design review, 2026-10-11](https://github.com/aaron-seq/Roneira-AI-HIFI/blob/2cdb26d/docs/model-design-review-2026-10-11.md) (removed later; this link keeps the last version)
+- [Model design review, 2026-10-11](https://github.com/Roneira/Roneira-AI-HIFI/blob/2cdb26d/docs/model-design-review-2026-10-11.md) (removed later; this link keeps the last version)

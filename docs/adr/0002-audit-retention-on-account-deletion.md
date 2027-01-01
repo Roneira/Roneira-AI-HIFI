@@ -1,7 +1,7 @@
 # ADR 0002: Retain audit events and unlink deleted profiles
 
 - Status: Accepted for the compatibility repair, 2026-10-20
-- Issue: [#174](https://github.com/aaron-seq/Roneira-AI-HIFI/issues/174)
+- Issue: [#174](https://github.com/Roneira/Roneira-AI-HIFI/issues/174)
 - Baseline: `7449cb4`; migration 015
 
 ## Problem and evidence
@@ -64,7 +64,7 @@ self-service deletion/confirmation flow. This repair does not invent them or
 introduce a deadline. Those policies must be decided before claiming erasure or
 shipping a user-facing deletion promise. Existing administrator access to retained
 rows is unchanged. New accounts cannot recover old rows through the nulled link.
-The unresolved policy is tracked in [#196](https://github.com/aaron-seq/Roneira-AI-HIFI/issues/196).
+The unresolved policy is tracked in [#196](https://github.com/Roneira/Roneira-AI-HIFI/issues/196).
 GoTrue rejects the deleted account at its user/refresh/password endpoints. Existing
 JWTs can remain cryptographically valid until expiry at other services; this
 repair does not implement global immediate token invalidation.

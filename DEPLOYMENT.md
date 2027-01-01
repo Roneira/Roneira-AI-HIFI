@@ -68,7 +68,7 @@ Vercel app or Supabase data. No production secret is stored in the file.
    ML service connected to this repository. Reuse it when appropriate rather
    than creating a duplicate. Its root must be `ml`, not the retired
    `ml-service` or `backend` directory.
-2. For a new service, open [Deploy to Render](https://render.com/deploy?repo=https://github.com/aaron-seq/Roneira-AI-HIFI)
+2. For a new service, open [Deploy to Render](https://render.com/deploy?repo=https://github.com/Roneira/Roneira-AI-HIFI)
    or choose **New → Blueprint**, connect this repository and select `main`.
    Review the plan: one free Python web service from the root `render.yaml`.
    Confirm the instance is Free before applying. The dashboard must accept
@@ -81,7 +81,7 @@ Vercel app or Supabase data. No production secret is stored in the file.
 
    | Setting | Value |
    |---|---|
-   | Repository / branch | `aaron-seq/Roneira-AI-HIFI` / `main` |
+   | Repository / branch | `Roneira/Roneira-AI-HIFI` / `main` |
    | Runtime | Python |
    | Root Directory | `ml` |
    | Build command | `pip install -r requirements.txt` |
@@ -128,7 +128,7 @@ repository. Set these dashboard values before deploying `main`:
 
 | Setting | Value |
 |---|---|
-| Repository / branch | `aaron-seq/Roneira-AI-HIFI` / `main` |
+| Repository / branch | `Roneira/Roneira-AI-HIFI` / `main` |
 | Root Directory | `/ml` |
 | Builder | Railpack |
 | Python | `3.11.9`, read from `ml/runtime.txt` |
