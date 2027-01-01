@@ -1,10 +1,10 @@
 # Contributing to Roneira AI HIFI
 
 Start with the [README](README.md) and [product plan](docs/product/README.md).
-Current work is tracked in [Milestone M5](https://github.com/aaron-seq/Roneira-AI-HIFI/milestone/5)
+Current work is tracked in [Milestone M5](https://github.com/Roneira/Roneira-AI-HIFI/milestone/5)
 and [Project #16](https://github.com/users/aaron-seq/projects/16).
 New contributors can start with a
-[good first issue](https://github.com/aaron-seq/Roneira-AI-HIFI/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22).
+[good first issue](https://github.com/Roneira/Roneira-AI-HIFI/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22).
 Search existing issues and PRs before starting work. An issue marked ready may
 still require a product or architecture decision; read its acceptance criteria.
 
@@ -145,7 +145,7 @@ respect private data and licensing, and avoid promises of investment performance
 
 ## Getting Help
 
-Use [GitHub issues](https://github.com/aaron-seq/Roneira-AI-HIFI/issues) for
+Use [GitHub issues](https://github.com/Roneira/Roneira-AI-HIFI/issues) for
 non-sensitive questions, bugs and proposals. Include reproducible steps, runtime
 versions and redacted errors. Contribution, deployment and research links above
 are the maintained guides; no office-hours, mentorship or support SLA is promised.

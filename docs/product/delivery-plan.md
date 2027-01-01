@@ -41,4 +41,4 @@ Roles denote responsibilities, not staffed positions or assigned people. Assign 
 
 ## Current tracking
 
-Active work is tracked in [Milestone M5](https://github.com/aaron-seq/Roneira-AI-HIFI/milestone/5) and [Project #16](https://github.com/users/aaron-seq/projects/16). The release-blocking and rollback rules are in [CONTRIBUTING.md](../../CONTRIBUTING.md#release-process).
+Active work is tracked in [Milestone M5](https://github.com/Roneira/Roneira-AI-HIFI/milestone/5) and [Project #16](https://github.com/users/aaron-seq/projects/16). The release-blocking and rollback rules are in [CONTRIBUTING.md](../../CONTRIBUTING.md#release-process).

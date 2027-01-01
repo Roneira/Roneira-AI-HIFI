@@ -1,8 +1,8 @@
 # ADR 0006: Preserve session horizons and correct persisted target-date semantics
 
 - **Status:** Proposed — human review requested, 2026-10-21.
-- **Review record:** [#198](https://github.com/aaron-seq/Roneira-AI-HIFI/issues/198); no approval inferred from existing code or merges. #198 was archived on 2026-10-27 without a recorded decision.
-- **Related issues:** [#146](https://github.com/aaron-seq/Roneira-AI-HIFI/issues/146) · [#157](https://github.com/aaron-seq/Roneira-AI-HIFI/issues/157) · [#171](https://github.com/aaron-seq/Roneira-AI-HIFI/issues/171) · [#183](https://github.com/aaron-seq/Roneira-AI-HIFI/issues/183)
+- **Review record:** [#198](https://github.com/Roneira/Roneira-AI-HIFI/issues/198); no approval inferred from existing code or merges. #198 was archived on 2026-10-27 without a recorded decision.
+- **Related issues:** [#146](https://github.com/Roneira/Roneira-AI-HIFI/issues/146) · [#157](https://github.com/Roneira/Roneira-AI-HIFI/issues/157) · [#171](https://github.com/Roneira/Roneira-AI-HIFI/issues/171) · [#183](https://github.com/Roneira/Roneira-AI-HIFI/issues/183)
 
 ## Context
 

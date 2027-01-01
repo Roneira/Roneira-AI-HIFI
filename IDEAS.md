@@ -2,18 +2,18 @@
 
 These are uncommitted proposals, not implemented features, delivery dates or
 investment recommendations. Use the [product plan](docs/product/README.md) and
-[Milestone M5](https://github.com/aaron-seq/Roneira-AI-HIFI/milestone/5) / [Project #16](https://github.com/users/aaron-seq/projects/16) for accepted
+[Milestone M5](https://github.com/Roneira/Roneira-AI-HIFI/milestone/5) / [Project #16](https://github.com/users/aaron-seq/projects/16) for accepted
 scope. Search existing issues before proposing work.
 
 ## Previously tracked (issues archived 2026-10-27)
 
 | Topic | Archived issue |
 |---|---|
-| Compare multiple horizons | [#146](https://github.com/aaron-seq/Roneira-AI-HIFI/issues/146) |
-| Trade journal, reconciled accounting and attribution | [#147](https://github.com/aaron-seq/Roneira-AI-HIFI/issues/147) |
-| Portfolio/trade risk planning | [#163](https://github.com/aaron-seq/Roneira-AI-HIFI/issues/163) |
-| Evidence-based ensemble choices | [#145](https://github.com/aaron-seq/Roneira-AI-HIFI/issues/145) |
-| Prospective forecast assessment | [#183](https://github.com/aaron-seq/Roneira-AI-HIFI/issues/183) |
+| Compare multiple horizons | [#146](https://github.com/Roneira/Roneira-AI-HIFI/issues/146) |
+| Trade journal, reconciled accounting and attribution | [#147](https://github.com/Roneira/Roneira-AI-HIFI/issues/147) |
+| Portfolio/trade risk planning | [#163](https://github.com/Roneira/Roneira-AI-HIFI/issues/163) |
+| Evidence-based ensemble choices | [#145](https://github.com/Roneira/Roneira-AI-HIFI/issues/145) |
+| Prospective forecast assessment | [#183](https://github.com/Roneira/Roneira-AI-HIFI/issues/183) |
 
 Technical indicators, in-app price alerts and historical walk-forward research
 already have implementations. Read [model behavior](ml/MODELS.md),

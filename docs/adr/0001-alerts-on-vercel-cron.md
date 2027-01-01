@@ -1,7 +1,7 @@
 # ADR 0001: Evaluate alerts with Vercel Cron, once per market close
 
 - **Status:** Accepted, 2026-10-09
-- **Issue:** [#148](https://github.com/aaron-seq/Roneira-AI-HIFI/issues/148)
+- **Issue:** [#148](https://github.com/Roneira/Roneira-AI-HIFI/issues/148)
 
 ## Context
 

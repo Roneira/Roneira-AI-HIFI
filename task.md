@@ -3,7 +3,7 @@
 Work in the canonical `src/`, `ml/`, `supabase/` and supporting `data/` paths.
 See [Architecture](ARCHITECTURE.md#canonical-surfaces) for runtime boundaries,
 the [README](README.md#training-and-testing) for checks, and
-[Milestone M5](https://github.com/aaron-seq/Roneira-AI-HIFI/milestone/5) / [Project #16](https://github.com/users/aaron-seq/projects/16) for current priorities. Legacy services are recoverable
+[Milestone M5](https://github.com/Roneira/Roneira-AI-HIFI/milestone/5) / [Project #16](https://github.com/users/aaron-seq/projects/16) for current priorities. Legacy services are recoverable
 from Git history, not supported development entrypoints.
 
 ## Guardrails

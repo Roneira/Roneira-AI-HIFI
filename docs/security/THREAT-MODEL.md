@@ -14,7 +14,7 @@ Out of scope: the security of the hosting platforms themselves (Vercel, Supabase
 
 The [architecture guardrails](../../ARCHITECTURE.md#guardrails) list the controls in detail.
 
-Never report a suspected vulnerability in a public issue. No private reporting channel is enabled yet ([#231](https://github.com/aaron-seq/Roneira-AI-HIFI/issues/231)). Until one is, ask the repository owner for a private route and leave the details out of that request, as [CONTRIBUTING.md](../../CONTRIBUTING.md#code-style-guidelines) describes.
+Never report a suspected vulnerability in a public issue. No private reporting channel is enabled yet ([#231](https://github.com/Roneira/Roneira-AI-HIFI/issues/231)). Until one is, ask the repository owner for a private route and leave the details out of that request, as [CONTRIBUTING.md](../../CONTRIBUTING.md#code-style-guidelines) describes.
 
 ## What needs protecting
 
@@ -53,9 +53,9 @@ Each gap is tracked in public at a level of detail that is safe to publish.
 
 | Gap | Tracking |
 |---|---|
-| No private vulnerability reporting, dependency alerts or branch protection | [#231](https://github.com/aaron-seq/Roneira-AI-HIFI/issues/231), owner setting |
-| A signed-in user can still post two audit event types about themselves (logout, settings change) with values the server does not verify. Only the actor is server-bound | Narrowed in [#237](https://github.com/aaron-seq/Roneira-AI-HIFI/pull/237) and [#238](https://github.com/aaron-seq/Roneira-AI-HIFI/issues/238); treat them as reports, not proof |
-| Migration 016 limits prediction-history writes to the row owner. Whether the hosted database has it is not verified | [#235](https://github.com/aaron-seq/Roneira-AI-HIFI/pull/235); applying it is an owner step |
-| Migration 017 audits price-alert changes in the database. The web app no longer reports them, so they go unrecorded until the hosted database has it | [#238](https://github.com/aaron-seq/Roneira-AI-HIFI/issues/238); applying it is an owner step |
+| No private vulnerability reporting, dependency alerts or branch protection | [#231](https://github.com/Roneira/Roneira-AI-HIFI/issues/231), owner setting |
+| A signed-in user can still post two audit event types about themselves (logout, settings change) with values the server does not verify. Only the actor is server-bound | Narrowed in [#237](https://github.com/Roneira/Roneira-AI-HIFI/pull/237) and [#238](https://github.com/Roneira/Roneira-AI-HIFI/issues/238); treat them as reports, not proof |
+| Migration 016 limits prediction-history writes to the row owner. Whether the hosted database has it is not verified | [#235](https://github.com/Roneira/Roneira-AI-HIFI/pull/235); applying it is an owner step |
+| Migration 017 audits price-alert changes in the database. The web app no longer reports them, so they go unrecorded until the hosted database has it | [#238](https://github.com/Roneira/Roneira-AI-HIFI/issues/238); applying it is an owner step |
 | Rate limits are counted per instance when Upstash is not configured, or when it fails or times out | By design; configure Upstash for shared limits |
 | Screener load, username listing and profile-failure fallbacks | GAP-14, GAP-17 and GAP-18 in the [decision log](../product/PROJECT-STATUS.md#decisions) |
